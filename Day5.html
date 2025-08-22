@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Layout</title>
+  
+  <style>
+    
+    .container {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+
+    
+    .box {
+      flex: 1;
+      padding: 20px;
+      border: 2px solid #333;
+      border-radius: 10px;
+      background: #f9f9f9;
+    }
+
+    h2 {
+      color: #2c3e50;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="container">
+    
+    <div class="box">
+      <h2>About Me</h2>
+      <p>
+        Hello! I am a 3rd year CSE student passionate about Web Development
+        and problem-solving. I enjoy working on projects and learning new tech.
+      </p>
+    </div>
+    
+    <div class="box">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>C++ (DSA)</li>
+        <li>React & Node.js</li>
+        <li>Database Management</li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
